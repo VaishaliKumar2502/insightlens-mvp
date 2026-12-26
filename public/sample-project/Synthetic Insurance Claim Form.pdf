@@ -1,0 +1,94 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 4 0 R >> >> /Contents 5 0 R >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+5 0 obj
+<< /Length 1053 >>
+stream
+BT
+/F1 11 Tf
+72 780 Td
+15 TL
+(SYNTHETIC SAMPLE - INSURANCE CLAIM FORM) Tj
+T*
+(This is a fictional sample document created to demonstrate InsightLens. Claim details,) Tj
+T*
+(names, numbers, dates, and amounts are invented. Do not treat this document as an) Tj
+T*
+(insurance or professional claim.) Tj
+T*
+() Tj
+T*
+(Claim Number: SAMPLE-2026-0001) Tj
+T*
+(Policy Holder: Alex Example \(fictional person\)) Tj
+T*
+(Policy Number: SAMPLE-POL-0001) Tj
+T*
+(Incident Date: 12 May 2030) Tj
+T*
+() Tj
+T*
+(Incident Description) Tj
+T*
+(The fictional insured vehicle was described as involved in a minor rear-end collision at) Tj
+T*
+(a sample intersection. All details are invented.) Tj
+T*
+() Tj
+T*
+(Estimated Damage) Tj
+T*
+(Front bumper replacement) Tj
+T*
+(Headlight replacement) Tj
+T*
+(Paint repair) Tj
+T*
+() Tj
+T*
+(Estimated Cost) Tj
+T*
+($2,850 \(fictional amount\)) Tj
+T*
+() Tj
+T*
+(Supporting Documents) Tj
+T*
+(Sample police report) Tj
+T*
+(Sample vehicle photos) Tj
+T*
+(Sample repair estimate) Tj
+T*
+() Tj
+T*
+(Claim Status) Tj
+T*
+(Pending fictional review) Tj
+T*
+ET
+endstream
+endobj
+xref
+0 6
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000241 00000 n 
+0000000311 00000 n 
+trailer
+<< /Size 6 /Root 1 0 R /Info << /Title (Synthetic Sample - Insurance Claim Form) /Producer (InsightLens Synthetic Sample Generator) >> >>
+startxref
+1416
+%%EOF

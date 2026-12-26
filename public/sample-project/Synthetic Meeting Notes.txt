@@ -1,0 +1,29 @@
+SYNTHETIC SAMPLE - PROJECT MEETING NOTES
+This is a fictional sample document created to demonstrate InsightLens. Names, dates, and decisions are invented.
+
+Project Kickoff Meeting
+Date: 15 June 2030
+
+Attendees (fictional names):
+- Avery Example
+- Jordan Sample
+- Casey Demo
+
+Agenda
+1. Discuss a sample AI-powered document analysis workflow.
+2. Review fictional customer requirements.
+3. Finalize a sample MVP scope.
+
+Decisions
+- Support PDF, DOCX, and TXT uploads.
+- Enable sample multi-document analysis.
+- Display uploaded document previews.
+- Generate fictional AI summaries and recommendations.
+
+Action Items
+- Sample backend team to implement document parsing.
+- Sample frontend team to build a document preview panel.
+- Sample QA team to prepare test scenarios.
+
+Next Meeting
+22 June 2030
